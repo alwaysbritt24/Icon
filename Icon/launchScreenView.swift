@@ -15,6 +15,6 @@ struct LaunchScreenView: View {
         Image("phoneLaunch")
             .resizable()
             .scaledToFit() // This makes the image fill the entire space
-            .ignoresSafeArea(.all, edges: .all) // This extends the image to the very edges of the screen
+            .ignoresSafeArea(.all, edges: .all) // This extends the image to the very edges of the screen ckjhjsdnvkjdxnv
     }
 }
